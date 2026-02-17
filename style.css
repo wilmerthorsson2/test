@@ -116,3 +116,120 @@ footer {
     padding: 2rem 0;
     margin-top: 3rem;
 }
+/* Grundinställningar med mattema */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Black', Gadget, sans-serif; /* Tjockare typsnitt för burgarkänsla */
+}
+
+body {
+    line-height: 1.6;
+    background-color: #fdf5e6; /* Old Lace - påminner om sesamfrön */
+    color: #4e342e; /* Mörkbrun text */
+}
+
+/* Navigering - "Toppbrödet" */
+header {
+    background: #8d6e63; /* Ljusbrunt bröd */
+    border-bottom: 8px solid #f4d03f; /* Smält ost-kant */
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #c0392b; /* Ketchup-röd vid hover */
+    border-radius: 20px;
+}
+
+/* Hero-sektion - "Köttet" */
+.hero {
+    background: linear-gradient(rgba(62, 39, 35, 0.7), rgba(62, 39, 35, 0.7)), 
+                url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f4d03f; /* Ost-gul text */
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    text-shadow: 3px 3px #c0392b; /* Ketchup-skugga */
+}
+
+/* Knappen - "Dressing" */
+.btn {
+    display: inline-block;
+    background: #27ae60; /* Sallads-grön */
+    color: #fff;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 4px #1e8449;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(3px);
+    box-shadow: 0 1px #1e8449;
+}
+
+/* Innehållskort - "Ingredienserna" */
+.card {
+    background: #fff;
+    padding: 2rem;
+    border-left: 10px solid #f39c12; /* Cheddar-kant */
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #c0392b;
+}
+
+/* Footer - "Bottenbrödet" */
+footer {
+    background: #6d4c41;
+    color: #f4d03f;
+    text-align: center;
+    padding: 3rem 0;
+    border-top: 15px solid #27ae60; /* Ett lager sallad ovanpå bottenbrödet */
+}
